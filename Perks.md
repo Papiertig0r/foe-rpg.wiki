@@ -124,3 +124,8 @@ Here are all appearing perks listed, sorted after sidestories and at which chapt
 (19) **Galloping Nightmare** (3) - Yay, now you are Nightmare incarnated. This could give you some issues with social life. Oh, and your standing towards every faction is set to hostile. On the bright side, we won’t list all the bonuses you get since it would take too long.
 
 (20) **Filly Luck** - Requirements: Level 8, Minimum Luck of 7. “Alright, we were just surrounded, okay? And the droids were all over the place, okay? And we got, like, five shots left, okay? Then all of a sudden, we hear a ruckus from downstairs and the next thing we know is that half the robots were brutally demolished piece by piece by Celestia-knows-who! With a stone! Real story, man, honest!” Occasionally, when facing robots or feral ghouls, you could find some groups of them already dead, brutally killed with a stone. Go Puppy!
+
+### Fallout Equestria: Project Horizon
+(1) **Rapid Reload** - All your weapon reloads are 25% faster than normal.
+
+(2) **Telekinetic Precision** - You’ve got a steady horn on your head for when you need to count sand, thread a needle, or keep a pin in a grenade.
