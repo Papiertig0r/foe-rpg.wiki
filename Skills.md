@@ -1,6 +1,8 @@
 ### Fallout: Equestria
+* Battle saddles
 * Firearms (maximum level reached)
 * Lockpicking (maximum level reached)
+* Magical energy weapons
 * Science (maximum level reached)
 * Stealth (maximum level reached)
 
