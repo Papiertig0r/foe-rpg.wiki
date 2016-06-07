@@ -130,14 +130,16 @@ Here are all appearing perks listed, sorted after sidestories and at which chapt
 
 (2) **Telekinetic Precision** - You’ve got a steady horn on your head for when you need to count sand, thread a needle, or keep a pin in a grenade.
 
-(3) Run and Gun - Better accuracy with ranged weapons while moving.
+(3) **Run and Gun** - Better accuracy with ranged weapons while moving.
+
+(4) **Friend of the Night** - Your eyes adapt quickly to low-light situations.
+
+(5) **Shotgun Surgeon** - When using shotguns, regardless of the type of ammunition used, you ignore an additional 10 points of a target’s damage threshold.
+
+(6) **Foal at Heart** - This perk greatly improves your interactions with children.
+
+(7) **Quick Draw** - Holstering and drawing weapons is 50% faster.
 
 #### Quest Perks
 
-(3) Minor Mutation: Rad Sight - When under the effects of minor radiation poisoning, gain +1 Perception in low light conditions. -15 to sneak, speech when not wearing sunglasses, authority glasses, or mirrored sunglasses.
-
-(4) Friend of the Night - Your eyes adapt quickly to low-light situations.
-
-(5) Shotgun Surgeon - When using shotguns, regardless of the type of ammunition used, you ignore an additional 10 points of a target’s damage threshold.
-
-(6) Foal at Heart - This perk greatly improves your interactions with children.
+(3) **Minor Mutation** Rad Sight - When under the effects of minor radiation poisoning, gain +1 Perception in low light conditions. -15 to sneak, speech when not wearing sunglasses, authority glasses, or mirrored sunglasses.
