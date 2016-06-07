@@ -10,3 +10,9 @@
 * Melee (implied in perk)
 * Throwing (implied in perk)
 * Unarmed (implied in perk)
+
+### Fallout Equestria: Project Horizons
+* Guns
+* Lockpicking
+* Melee
+* Speech
