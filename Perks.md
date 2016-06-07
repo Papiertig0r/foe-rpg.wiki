@@ -140,6 +140,29 @@ Here are all appearing perks listed, sorted after sidestories and at which chapt
 
 (7) **Quick Draw** - Holstering and drawing weapons is 50% faster.
 
-#### Quest Perks
+(8) **Rad resistance** - You resist 20% of radiation exposure. This makes you 20% cooler!
 
+(9) **Tough Hide** (1) - The brutal experiences of the Equestrian Wasteland have toughened you. You gain +3 Damage Threshold for each level of this perk you take.
+
+(10) **Intense Training** - Your experiences travelling in the Wasteland have allowed you to add one to your intelligence.
+
+(11) **Tough hide** (2) - The Brutal experiences of the Equestrian Wasteland have toughened you. You gain +3 Damage Threshold for each level of this perk you take.
+
+(12) **Finesse** - Your attacks show a lot of finesse... or maybe it’s just dumb luck. Either way, you have a higher chance to score a critical hit.
+
+(13) **Sniper** - Your chance to hit an opponent’s head in S.A.T.S. is greatly increased.
+
+(14) **Chemist** - Chems you take now last twice as long.
+
+(15) **Hit the Deck* - You’ve been hit by one too many explosions. Perhaps it’s time to consider a new career? +25 Damage Threshold against explosives.
+
+(16) **
+
+#### Quest Perks
 (3) **Minor Mutation** Rad Sight - When under the effects of minor radiation poisoning, gain +1 Perception in low light conditions. -15 to sneak, speech when not wearing sunglasses, authority glasses, or mirrored sunglasses.
+
+(7) **The Stare** (1) - You can intimidate non-hostile contacts through eye contact.
+
+(10) **Telekinetic Bullet** (1) - you may now attack enemies at close range with a bolt of telekinetic energy equivalent to a pistol.
+
+(11) **Telekinetic Bullet** (2): Your telekinetic bullet now does damage equivalent to a shotgun slug. You are limited to a number of bullets per day equal to your endurance.
