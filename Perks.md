@@ -156,7 +156,7 @@ Here are all appearing perks listed, sorted after sidestories and at which chapt
 
 (15) **Hit the Deck* - You’ve been hit by one too many explosions. Perhaps it’s time to consider a new career? +25 Damage Threshold against explosives.
 
-(16) **
+(16) **Action Mare** (1) - +15 Action Points
 
 #### Quest Perks
 (3) **Minor Mutation** Rad Sight - When under the effects of minor radiation poisoning, gain +1 Perception in low light conditions. -15 to sneak, speech when not wearing sunglasses, authority glasses, or mirrored sunglasses.
