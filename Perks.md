@@ -158,6 +158,8 @@ Here are all appearing perks listed, sorted after sidestories and at which chapt
 
 (16) **Action Mare** (1) - +15 Action Points
 
+(17) **Action Mare** (2): +15 additional AP in S.A.T.S.
+
 #### Quest Perks
 (3) **Minor Mutation** Rad Sight - When under the effects of minor radiation poisoning, gain +1 Perception in low light conditions. -15 to sneak, speech when not wearing sunglasses, authority glasses, or mirrored sunglasses.
 
