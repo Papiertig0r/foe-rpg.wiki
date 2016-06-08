@@ -162,6 +162,12 @@ Here are all appearing perks listed, sorted after sidestories and at which chapt
 
 (18) **Ghoulfriend* - 10% more damage to ghoul targets and an opportunity for additional speech options.
 
+(19) **Dealer’s Ante**- Every time you kill an opponent in S.A.T.S., the spell immediately regenerates 20% AP.
+
+(20) **Ferocious Loyalty** - When you drop below 50% HP, companions gain DT.
+
+(21) **Light Trot* - You are agile, lucky, and always careful; or maybe you just mastered the art of self-levitation. Either way, you never set off landmines or floor based traps.
+
 #### Quest Perks
 (3) **Minor Mutation** Rad Sight - When under the effects of minor radiation poisoning, gain +1 Perception in low light conditions. -15 to sneak, speech when not wearing sunglasses, authority glasses, or mirrored sunglasses.
 
