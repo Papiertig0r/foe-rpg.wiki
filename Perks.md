@@ -160,6 +160,8 @@ Here are all appearing perks listed, sorted after sidestories and at which chapt
 
 (17) **Action Mare** (2): +15 additional AP in S.A.T.S.
 
+(18) **Ghoulfriend* - 10% more damage to ghoul targets and an opportunity for additional speech options.
+
 #### Quest Perks
 (3) **Minor Mutation** Rad Sight - When under the effects of minor radiation poisoning, gain +1 Perception in low light conditions. -15 to sneak, speech when not wearing sunglasses, authority glasses, or mirrored sunglasses.
 
