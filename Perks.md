@@ -168,6 +168,13 @@ Here are all appearing perks listed, sorted after sidestories and at which chapt
 
 (21) **Light Trot* - You are agile, lucky, and always careful; or maybe you just mastered the art of self-levitation. Either way, you never set off landmines or floor based traps.
 
+(22) **Intensive Training** - Your recent experiences have granted you a +1 to your endurance.
+
+(23) **Weapon Handling** - Either your horn’s gotten tough enough to handle the kick or you’ve broken in that battle saddle. Weapon strength requirements are two less for you.
+
+(24) **Terrifying presence** - When you’ve got that shooty look going, you can make lesser enemies run in terror and balk greater opponents.
+
+(25) **Nerves of Steel** - You now regenerate AP as if you were Rainbow Dash: 20% faster.
 #### Quest Perks
 (3) **Minor Mutation** Rad Sight - When under the effects of minor radiation poisoning, gain +1 Perception in low light conditions. -15 to sneak, speech when not wearing sunglasses, authority glasses, or mirrored sunglasses.
 
@@ -176,3 +183,9 @@ Here are all appearing perks listed, sorted after sidestories and at which chapt
 (10) **Telekinetic Bullet** (1) - you may now attack enemies at close range with a bolt of telekinetic energy equivalent to a pistol.
 
 (11) **Telekinetic Bullet** (2): Your telekinetic bullet now does damage equivalent to a shotgun slug. You are limited to a number of bullets per day equal to your endurance.
+
+(22) **The Power of Friendship** - When fighting alongside your companions, you receive an additional +5 DT and +10% damage inflicted.
+
+(23) **Star touched** - The stars are watching out for you: others suffer a 10% penalty to crit chance and a 25% penalty to crit damage against you.
+
+(25) **Magic Penetration* - Your magic bullet spell ignores 15 DT of armor.
