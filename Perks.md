@@ -177,6 +177,8 @@ Here are all appearing perks listed, sorted after sidestories and at which chapt
 (25) **Nerves of Steel** - You now regenerate AP as if you were Rainbow Dash: 20% faster.
 
 (26) **Forged in the Hoof** - You’ve sucked up more Enervation than any pony should live through. You suffer 25% less Enervation damage, and your healing items decay half as fast while in your possession.
+
+(27) **Made of Stubbornium** - You just don’t know when to up and die! When reduced to 25% or fewer hit points, you gain +6 DT and regenerate 2hp/sec till above 25% hit points.
 #### Quest Perks
 (3) **Minor Mutation** Rad Sight - When under the effects of minor radiation poisoning, gain +1 Perception in low light conditions. -15 to sneak, speech when not wearing sunglasses, authority glasses, or mirrored sunglasses.
 
@@ -190,4 +192,6 @@ Here are all appearing perks listed, sorted after sidestories and at which chapt
 
 (23) **Star touched** - The stars are watching out for you: others suffer a 10% penalty to crit chance and a 25% penalty to crit damage against you.
 
-(25) **Magic Penetration* - Your magic bullet spell ignores 15 DT of armor.
+(25) **Magic Penetration** - Your magic bullet spell ignores 15 DT of armor.
+
+(27) **Magic Bullet** (3) -- The range of your magic bullet spell has increased by a factor of five.
