@@ -179,6 +179,8 @@ Here are all appearing perks listed, sorted after sidestories and at which chapt
 (26) **Forged in the Hoof** - You’ve sucked up more Enervation than any pony should live through. You suffer 25% less Enervation damage, and your healing items decay half as fast while in your possession.
 
 (27) **Made of Stubbornium** - You just don’t know when to up and die! When reduced to 25% or fewer hit points, you gain +6 DT and regenerate 2hp/sec till above 25% hit points.
+
+(30) **Eye for Eye** - For each crippled limb you have, you do an additional 10% damage.
 #### Quest Perks
 (3) **Minor Mutation** Rad Sight - When under the effects of minor radiation poisoning, gain +1 Perception in low light conditions. -15 to sneak, speech when not wearing sunglasses, authority glasses, or mirrored sunglasses.
 
