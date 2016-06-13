@@ -181,6 +181,18 @@ Here are all appearing perks listed, sorted after sidestories and at which chapt
 (27) **Made of Stubbornium** - You just don’t know when to up and die! When reduced to 25% or fewer hit points, you gain +6 DT and regenerate 2hp/sec till above 25% hit points.
 
 (30) **Eye for Eye** - For each crippled limb you have, you do an additional 10% damage.
+
+(34) **Cyberpony** - +1 Endurance, +10% radiation resistance, +10% poison resistance, +10% damage resistance.
+
+(35) **Calibration needed** -  -1 Strength, -1 agility, -1 intelligence.
+
+(36) **Swift learner** (1) - You gain an additional 10% whenever experience points are earned.
+
+(37) **Hunter** - In combat, you do 75% more critical damage against animals and mutated animals.
+
+(38) **Run 'n Gun** - Halved spread with one-handed ranged weapons while walking or running.
+
+(39) **Gunslinger** - Halved spread with one-handed ranged weapons while walking or running.
 #### Quest Perks
 (3) **Minor Mutation** Rad Sight - When under the effects of minor radiation poisoning, gain +1 Perception in low light conditions. -15 to sneak, speech when not wearing sunglasses, authority glasses, or mirrored sunglasses.
 
@@ -188,7 +200,7 @@ Here are all appearing perks listed, sorted after sidestories and at which chapt
 
 (10) **Telekinetic Bullet** (1) - you may now attack enemies at close range with a bolt of telekinetic energy equivalent to a pistol.
 
-(11) **Telekinetic Bullet** (2): Your telekinetic bullet now does damage equivalent to a shotgun slug. You are limited to a number of bullets per day equal to your endurance.
+(11) **Telekinetic Bullet** (2) - Your telekinetic bullet now does damage equivalent to a shotgun slug. You are limited to a number of bullets per day equal to your endurance.
 
 (22) **The Power of Friendship** - When fighting alongside your companions, you receive an additional +5 DT and +10% damage inflicted.
 
@@ -196,4 +208,8 @@ Here are all appearing perks listed, sorted after sidestories and at which chapt
 
 (25) **Magic Penetration** - Your magic bullet spell ignores 15 DT of armor.
 
-(27) **Magic Bullet** (3) -- The range of your magic bullet spell has increased by a factor of five.
+(27) **Magic Bullet** (3) - The range of your magic bullet spell has increased by a factor of five.
+
+(34) **Calibration needed** -  -1 Strength, -1 agility, -1 intelligence
+
+(39) **Kissed by Discord** - Do you really want to know?
