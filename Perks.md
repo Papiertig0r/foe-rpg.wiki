@@ -195,6 +195,8 @@ Here are all appearing perks listed, sorted after sidestories and at which chapt
 (39) **Gunslinger** - Halved spread with one-handed ranged weapons while walking or running.
 
 (40) **Toughness** (1) - +3 DT permanently.
+
+(41) **Toughness** (2) - +3 DT perminently
 #### Quest Perks
 (3) **Minor Mutation** Rad Sight - When under the effects of minor radiation poisoning, gain +1 Perception in low light conditions. -15 to sneak, speech when not wearing sunglasses, authority glasses, or mirrored sunglasses.
 
