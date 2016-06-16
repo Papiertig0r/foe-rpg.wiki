@@ -197,6 +197,10 @@ Here are all appearing perks listed, sorted after sidestories and at which chapt
 (40) **Toughness** (1) - +3 DT permanently.
 
 (41) **Toughness** (2) - +3 DT perminently
+
+(42) **Terrifying Presence** - Can intimidate foes through dialogue; closing dialogue results in the foe fleeing for 5 seconds.
+
+(44) **Black Widow** - +10% damage to the opposite sex and unique dialogue options with certain characters.
 #### Quest Perks
 (3) **Minor Mutation** Rad Sight - When under the effects of minor radiation poisoning, gain +1 Perception in low light conditions. -15 to sneak, speech when not wearing sunglasses, authority glasses, or mirrored sunglasses.
 
@@ -217,3 +221,5 @@ Here are all appearing perks listed, sorted after sidestories and at which chapt
 (34) **Calibration needed** -  -1 Strength, -1 agility, -1 intelligence
 
 (39) **Kissed by Discord** - Do you really want to know?
+
+(43) **Rationality** - You can now sleep successfully and will no longer suffer penalties for sleep deprivation.
