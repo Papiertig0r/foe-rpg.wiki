@@ -201,6 +201,8 @@ Here are all appearing perks listed, sorted after sidestories and at which chapt
 (42) **Terrifying Presence** - Can intimidate foes through dialogue; closing dialogue results in the foe fleeing for 5 seconds.
 
 (44) **Black Widow** - +10% damage to the opposite sex and unique dialogue options with certain characters.
+
+(45) **Finesse** - +5% Critical Chance.
 #### Quest Perks
 (3) **Minor Mutation** Rad Sight - When under the effects of minor radiation poisoning, gain +1 Perception in low light conditions. -15 to sneak, speech when not wearing sunglasses, authority glasses, or mirrored sunglasses.
 
