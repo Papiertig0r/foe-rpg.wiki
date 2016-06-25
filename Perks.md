@@ -203,6 +203,14 @@ Here are all appearing perks listed, sorted after sidestories and at which chapt
 (44) **Black Widow** - +10% damage to the opposite sex and unique dialogue options with certain characters.
 
 (45) **Finesse** - +5% Critical Chance.
+
+(46) **Rad Resistance** -  25% radiation resistance.
+
+(47) **Shotgun Diplomacy** - +5% crit while using shotguns
+
+(48) **Team player** - All party members and allies gain +5% damage when in sight of you.
+
+(49) **Eye for Eye** - All 10 damage for each limb crippled.
 #### Quest Perks
 (3) **Minor Mutation** Rad Sight - When under the effects of minor radiation poisoning, gain +1 Perception in low light conditions. -15 to sneak, speech when not wearing sunglasses, authority glasses, or mirrored sunglasses.
 
@@ -225,3 +233,5 @@ Here are all appearing perks listed, sorted after sidestories and at which chapt
 (39) **Kissed by Discord** - Do you really want to know?
 
 (43) **Rationality** - You can now sleep successfully and will no longer suffer penalties for sleep deprivation.
+
+(47) **You Got a Friend in Me!** - You’ve been joined telepathically with the Goddess in Unity. This offers new dialogue options.
